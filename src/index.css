@@ -1,0 +1,60 @@
+
+@import "tailwindcss";
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #080b18;
+  color: white;
+  font-family: Inter, system-ui, sans-serif;
+}
+
+::selection {
+  background: #7c3aed;
+  color: white;
+}
+
+.container-width {
+  width: min(1120px, 90%);
+  margin-inline: auto;
+}
+
+.section-padding {
+  padding-block: 100px;
+}
+
+.gradient-text {
+  background: linear-gradient(90deg, #38bdf8, #3b82f6, #a78bfa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.glass-card {
+  background: rgba(255,255,255,0.035);
+  border: 1px solid rgba(255,255,255,0.09);
+  backdrop-filter: blur(14px);
+}
+
+@media(max-width:640px) {
+  .section-padding {
+    padding-block: 70px;
+  }
+}
+
+@media(prefers-reduced-motion:reduce) {
+  *,*::before,*::after {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
